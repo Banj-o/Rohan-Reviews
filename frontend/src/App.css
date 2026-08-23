@@ -1,0 +1,42 @@
+/* src/App.css */
+
+:root {
+  --color-bg: #f5f0ff;
+  --color-text: #1f1646;
+  --max-width: 1200px;
+  --page-padding-x: 32px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app__main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  border: 1px solid blue;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+.app__main > * {
+  width: 100%;
+  padding: 0 var(--page-padding-x);
+}

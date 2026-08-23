@@ -1,0 +1,85 @@
+/* src/components/layout/Header.css */
+
+/* Header.css */
+
+.header {
+  width: 100%;
+  display: flex;
+  border-bottom: 1px solid rgba(31, 22, 70, 0.06);
+}
+
+.header__inner {
+  width: 100%;
+  padding: 20px var(--page-padding-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* ensures brand sits at left, nav fills middle */
+}
+
+/* Brand / logo */
+.header__brand {
+  flex: 1;
+  font-weight: 700;
+  font-size: 1.5rem; /* bigger logo text */
+  letter-spacing: 0.03em;
+
+}
+
+.header__logo {
+  color: #392c8b;
+}
+
+/* Navigation */
+.header__nav {
+  flex: 1; /* take all the space between logo and avatar */
+  display: flex;
+  justify-content: center; /* center the list overall */
+  gap: 5rem; /* more spread out between items */
+  font-size: 1.25rem; /* larger nav text */
+}
+
+.header__nav-item {
+  position: relative;
+  text-decoration: none;
+  color: rgba(31, 22, 70, 0.7);
+  padding-bottom: 6px;
+}
+
+.header__nav-item:hover {
+  color: rgba(31, 22, 70, 0.95);
+}
+
+.header__nav-item--active {
+  color: #392c8b;
+}
+
+.header__nav-item--active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  border-radius: 999px;
+  background-color: #5b3df5;
+}
+
+.header__right {
+    flex: 1;
+}
+/* Small-screen tweak */
+@media (max-width: 720px) {
+  .header__inner {
+    padding-inline: 16px;
+    gap: 16px;
+  }
+
+  .header__nav {
+    gap: 20px;
+    font-size: 0.9rem;
+  }
+
+  .header__brand {
+    font-size: 1.05rem;
+  }
+}

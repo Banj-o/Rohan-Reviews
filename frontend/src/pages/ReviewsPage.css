@@ -1,0 +1,41 @@
+/* src/pages/ReviewsPage.css */
+
+.reviews-page {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  border: 1px solid red;
+}
+
+/* Top hero + about card */
+.reviews-page__intro {
+  display: grid;
+  grid-template-columns: 2.1fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Let hero take most of the width */
+.reviews-page__intro-main {
+  min-width: 0;
+}
+
+.reviews-page__intro-aside {
+  min-width: 0;
+}
+
+/* General spacing between sections */
+.reviews-page__section {
+  margin-top: 8px;
+}
+
+/* Basic responsiveness */
+@media (max-width: 960px) {
+  .reviews-page__intro {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-page__intro-aside {
+    order: -1; /* optional: move About card above hero on small screens */
+  }
+}

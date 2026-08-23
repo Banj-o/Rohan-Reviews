@@ -1,0 +1,97 @@
+/* src/components/hero/HeroSearch.css */
+
+/* Search bar container */
+.hero-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  background-color: #f8f3ff;
+  border-radius: 999px;
+  box-shadow: 0 18px 45px rgba(39, 20, 105, 0.15);
+  margin-bottom: 16px;
+  max-width: 700px;
+}
+
+/* Search input */
+.hero-search__input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 8px 16px;
+  font-size: 0.95rem;
+  color: #1f1646;
+  outline: none;
+}
+
+.hero-search__input::placeholder {
+  color: rgba(31, 22, 70, 0.45);
+}
+
+/* Search button */
+.hero-search__button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 24px;
+  background: #5b3df5;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 12px 30px rgba(63, 36, 201, 0.4);
+  white-space: nowrap;
+}
+
+.hero-search__button:hover {
+  background: #4a30d0;
+}
+
+/* Popular searches container */
+.hero-search__popular {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-search__popular-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgba(31, 22, 70, 0.7);
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+
+.hero-search__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Individual tag pill */
+.hero-search__tag {
+  border: none;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  background-color: #f0e7ff;
+  color: #392c8b;
+  cursor: pointer;
+}
+
+.hero-search__tag:hover {
+  background-color: #e3d6ff;
+}
+
+/* Responsive behavior */
+@media (max-width: 720px) {
+  .hero-search {
+    flex-direction: column;
+    align-items: stretch;
+    border-radius: 20px;
+  }
+
+  .hero-search__button {
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,8 @@
+/* src/index.css */
+/* (empty or only resets you actually want) */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
