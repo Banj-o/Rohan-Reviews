@@ -33,7 +33,7 @@ function ReviewsPage() {
         <BrowseReviewsSection />
       </section>
 
-      {/* Recently reviewed grid */}
+      {/* Recently reviewed grid  */}
       <section className="reviews-page__section">
         <RecentlyReviewedSection />
       </section>
