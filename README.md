@@ -22,6 +22,7 @@ I created this project to strengthen my full-stack development skills and to sho
 - Python
 - Django
 - HTML/CSS
+- React.js
 - Relational database support through Django models
 
 ## Project Status
